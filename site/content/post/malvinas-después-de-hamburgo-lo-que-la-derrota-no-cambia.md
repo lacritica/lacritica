@@ -2,7 +2,7 @@
 title: 'Malvinas después de Hamburgo: lo que la derrota no cambia'
 slug: malvinas-despues-de-hamburgo
 date: 2026-11-28T17:18:00
-draft: true
+draft: false
 description: 'La Argentina perdió en Hamburgo, pero la derrota fue procesal: la disputa por Malvinas sigue abierta y el derecho es nuestro mejor camino.'
 categories:
   - ensayos
