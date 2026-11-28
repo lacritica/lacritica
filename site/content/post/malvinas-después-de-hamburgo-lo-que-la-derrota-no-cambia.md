@@ -13,8 +13,8 @@ thumbnail:
     epigraph: ''
     copyright: ''
 cover: []
-highlight: false
-highlight2: true
+highlight: true
+highlight2: false
 simposio_grid: false
 exclude_thumbnail_from_body: false
 callouts: []
