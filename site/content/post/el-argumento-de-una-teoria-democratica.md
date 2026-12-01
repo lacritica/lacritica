@@ -1,5 +1,5 @@
 ---
-title: "El argumento de una teoria democrática del derecho"
+title: "El argumento de una teoría democrática del derecho"
 slug: el-argumento-de-una-teoria-democratica
 date: 2026-12-01
 description: 'Que la pregunta más importante que se hace la filosofía del derecho tenga una respuesta atada al ideal del autogobierno colectivo.'
