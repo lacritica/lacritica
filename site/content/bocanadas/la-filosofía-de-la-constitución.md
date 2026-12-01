@@ -3,7 +3,8 @@ title: La filosofía de la Constitución es contraria a la del gobierno
 date: 2026-01-02
 description: En recuerdo a Rob Reiner 
 author: 
-  - Roberto Gargarella y Marcelo Alegre 
+  - Roberto Gargarella
+  - Marcelo Alegre
 draft: false
 obra_reseñada: 
 exclude_thumbnail_from_body: true
