@@ -1,17 +1,30 @@
 ---
-title: "Claroscuros de la transición democrática en Venezuela"
+title: Claroscuros de la transición democrática en Venezuela
 slug: claroscuros-venezolanos
 date: 2026-11-20
-description: 'Resumen o descripción breve de la nota.'
+draft: false
+description: Qué pasó, qué está pasando, qué puede pasar
 categories:
   - ensayos
 author:
   - José Ignacio Hernández G.
 thumbnail:
-  - src: '/img/brc19.jpeg'
+  - src: /img/brc19.jpeg
+    epigraph: ''
+    copyright: ''
+cover: []
 highlight: false
 highlight2: false
+simposio_grid: false
 exclude_thumbnail_from_body: true
+callouts: []
+featured_callout: null
+obra_reseñada: ''
+simposio: ''
+short_simposio: ''
+publicado_originalmente_en: ''
+autores_grouped: ''
+weight: null
 ---
 
 *Darkness cannot drive out darkness; only light can do that. Martin Luther King Jr.*
