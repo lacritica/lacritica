@@ -1,6 +1,6 @@
 ---
 title: "La Crítica, por Maurino"
-slug: gus-aniversario
+slug: gus-m-aniversario
 date: 2026-12-10
 description: 'Resumen o descripción breve de la nota.'
 categories:
