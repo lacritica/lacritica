@@ -139,9 +139,16 @@ body.theme-dynamic .taxonomy-bar li a {
   color: var(--hero-theme-nav-text);
 }
 
+/* Only the banner gets position: relative. The taxonomy bar must keep its
+   position: sticky (set in the "taxonomy bar + layout" section) so the
+   hide-on-scroll-down / show-on-scroll-up script in site_header.html works;
+   sticky is also positioned, so the bar's ::before still anchors to it. */
+body.theme-dynamic .header .banner {
+  position: relative;
+}
+
 body.theme-dynamic .header .banner,
 body.theme-dynamic .taxonomy-bar {
-  position: relative;
   isolation: isolate;
 }
 
