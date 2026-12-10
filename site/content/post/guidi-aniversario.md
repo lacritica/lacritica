@@ -5,6 +5,7 @@ date: 2026-12-10
 description: 'Resumen o descripción breve de la nota.'
 categories:
   - ensayos
+  - aniversario
 author:
   - Sebastián Guidi
 thumbnail:
