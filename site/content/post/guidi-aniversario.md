@@ -1,5 +1,5 @@
 ---
-title: "Guidi aniversario"
+title: "Un año en La Crítica"
 slug: guidi-aniversario
 date: 2026-12-10
 description: 'Resumen o descripción breve de la nota.'

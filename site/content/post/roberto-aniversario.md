@@ -1,5 +1,5 @@
 ---
-title: "Lcbal"
+title: "Un año en La Crítica"
 slug: lcbal
 date: 2026-12-08
 description: 'Resumen o descripción breve de la nota.'
