@@ -52,7 +52,7 @@ collections:
       # The first five are the menu sections. The rest group posts into
       # dossiers: "simposio" marks a post of the active symposium (it is taken
       # out of the home columns while content/simposios/_index.md has show on);
-      # the "Especial …" and "Jürgen Habermas" values are hidden from the menu
+      # the "Especial …", "Jürgen Habermas" and "aniversario" values are hidden from the menu
       # and feed their own blocks. A new dossier needs its value added here.
       - label: "Category"
         name: "categories"
@@ -72,6 +72,7 @@ collections:
           - { label: "Especial: Reforma laboral", value: "especial reforma laboral" }
           - { label: "Especial: Ley Penal Juvenil", value: "Especial Ley Penal Juvenil" }
           - { label: "Especial: Jürgen Habermas", value: "Jürgen Habermas" }
+          - { label: "Especial: Primer aniversario", value: "aniversario" }
 
       - label: "Author"
         name: "author"

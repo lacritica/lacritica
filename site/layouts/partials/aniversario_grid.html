@@ -1,0 +1,46 @@
+{{/* Same block as habermas_grid.html, fed by the "aniversario" category,
+     listing each post by its author name(s).
+     Shows only while at least one post carries that category; ordered
+     alphabetically by the displayed author name (i.e. by first name),
+     ignoring case and accents; posts without author sort by title. Reuses the .habermas-hero styles; .aniversario-hero
+     only swaps the background image (static/css/custom.css). */}}
+{{ $posts := where .Site.RegularPages "Section" "post" }}
+{{ $aniversarioPosts := where $posts ".Params.categories" "intersect" (slice "aniversario" "Aniversario") }}
+{{ $sorted := slice }}
+{{ range $aniversarioPosts }}
+  {{ $label := .Title }}
+  {{ if .Params.author }}{{ $label = partial "author_inline.html" . | strings.TrimSpace }}{{ end }}
+  {{ $key := $label | lower }}
+  {{ $key = replaceRE "[áàäâã]" "a" $key }}
+  {{ $key = replaceRE "[éèëê]" "e" $key }}
+  {{ $key = replaceRE "[íìïî]" "i" $key }}
+  {{ $key = replaceRE "[óòöôõ]" "o" $key }}
+  {{ $key = replaceRE "[úùüû]" "u" $key }}
+  {{ $key = replaceRE "ñ" "n{" $key }}
+  {{ $sorted = $sorted | append (dict "key" $key "page" .) }}
+{{ end }}
+{{ $aniversarioPosts = slice }}
+{{ range sort $sorted "key" }}{{ $aniversarioPosts = $aniversarioPosts | append .page }}{{ end }}
+
+{{ if $aniversarioPosts }}
+<div class="habermas-hero aniversario-hero">
+  <div class="habermas-hero-inner">
+    <div class="habermas-hero-left">
+      <!-- intentionally empty — background image shows here -->
+    </div>
+    <div class="habermas-hero-right">
+      <h2 class="habermas-hero-title">
+        UN AÑO EN LA CRÍTICA
+      </h2>
+      <ul class="habermas-hero-list">
+        {{ range $aniversarioPosts }}
+          <li>
+            {{/* Author name(s) link to the post; posts without author fall back to the title */}}
+            <a href="{{ .RelPermalink }}">{{ if .Params.author }}{{ partial "author_inline.html" . | strings.TrimSpace }}{{ else }}{{ .Title }}{{ end }}</a>
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</div>
+{{ end }}

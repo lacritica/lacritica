@@ -24,6 +24,15 @@
   {{ $filtered = $temp }}
 {{ end }}
 
+{{/* Posts in the "aniversario" category have their own grid; keep them out of the hero */}}
+{{ $temp := slice }}
+{{ range $filtered }}
+  {{ if not (intersect (.Params.categories | default slice) (slice "aniversario" "Aniversario")) }}
+    {{ $temp = $temp | append . }}
+  {{ end }}
+{{ end }}
+{{ $filtered = $temp }}
+
 {{ $p0 := index $filtered 0 }}
 {{ $p1 := index $filtered 1 }}
 {{ $p2 := index $filtered 2 }}

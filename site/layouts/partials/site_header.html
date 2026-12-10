@@ -1,7 +1,7 @@
 <header class="header">
   <div class="banner">
     <a href="{{ "/" | relURL }}" class="logo-link">
-      {{ partial "logo.svg" . }}
+      {{ partial "logo_unicolor_theme.svg" . }}
     </a>
   </div>
 </header>
@@ -14,7 +14,7 @@
 
   <div class="taxonomy-list">
     {{ with .Site.Taxonomies.categories }}
-      {{ $exclude := slice "catastrophe" "catastrofe" "internal" "especial-reforma-laboral" "especial-ley-penal-juvenil" "simposio" "hidden" }}
+      {{ $exclude := slice "catastrophe" "catastrofe" "internal" "especial-reforma-laboral" "especial-ley-penal-juvenil" "simposio" "hidden" "aniversario" }}
 
       {{ range $key, $value := . }}
         {{ $slug := $key | urlize }}

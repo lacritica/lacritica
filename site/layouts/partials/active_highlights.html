@@ -13,9 +13,13 @@
     {{ $active.urls }}        -> slice of RelPermalinks of the active posts
 */}}
 
+{{/* Posts in the "aniversario" category have their own grid and never
+     become the hero's featured post, even if flagged `highlight: true`. */}}
 {{ $highlight := false }}
-{{ range first 1 (where .Site.RegularPages "Params.highlight" true).ByDate.Reverse }}
-  {{ $highlight = . }}
+{{ range (where .Site.RegularPages "Params.highlight" true).ByDate.Reverse }}
+  {{ if and (not $highlight) (not (intersect (.Params.categories | default slice) (slice "aniversario" "Aniversario"))) }}
+    {{ $highlight = . }}
+  {{ end }}
 {{ end }}
 
 {{ $highlight2 := false }}
