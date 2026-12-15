@@ -1,15 +1,15 @@
 ---
-title: "Un año en La Crítica"
+title: "Un año en La Crítica #2"
 slug: rau_aniversario
 date: 2026-12-08
-description: 'Resumen o descripción breve de la nota.'
+description: 'Algunas ideas de nuestros editores, con motivo de nuestro primer aniversario.'
 categories:
   - ensayos
   - aniversario
 author:
   - Ramiro Álvarez Ugarte
 thumbnail:
-  - src: '/img/placeholder.jpg'
+  - src: '/img/un-ano-en-la-critica-2.jpeg'
 highlight: true
 highlight2: false
 exclude_thumbnail_from_body: true

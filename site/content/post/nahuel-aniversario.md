@@ -1,16 +1,16 @@
 ---
-title: Un año de La Crítica
+title: "Un año en La Crítica #6"
 slug: nahuel-aniversario
 date: 2026-12-09
 draft: false
-description: Resumen o descripción breve de la nota.
+description: 'Algunas ideas de nuestros editores, con motivo de nuestro primer aniversario.'
 categories:
   - ensayos
   - aniversario
 author:
   - Nahuel Maisley
 thumbnail:
-  - src: /img/placeholder.jpg
+  - src: '/img/un-ano-en-la-critica-6.jpeg'
     epigraph: ''
     copyright: ''
 cover: []

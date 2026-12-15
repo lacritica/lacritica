@@ -5,7 +5,7 @@ date: 2026-12-15
 draft: true
 description: 'El traje chico de la constitución queda cada vez más incómodo.'
 categories:
-  - ensayos
+  - debates
 author:
   - Roberto Gargarella 
 thumbnail:

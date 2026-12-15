@@ -1,15 +1,15 @@
 ---
-title: "Un año en La Crítica"
+title: "Un año en La Crítica #3"
 slug: guidi-aniversario
 date: 2026-12-10
-description: 'Resumen o descripción breve de la nota.'
+description: 'Algunas ideas de nuestros editores, con motivo de nuestro primer aniversario.'
 categories:
   - ensayos
   - aniversario
 author:
   - Sebastián Guidi
 thumbnail:
-  - src: '/img/placeholder.jpg'
+  - src: '/img/un-ano-en-la-critica-3.jpeg'
 highlight: false
 highlight2: false
 exclude_thumbnail_from_body: true
