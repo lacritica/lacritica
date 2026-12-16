@@ -2,7 +2,7 @@
 title: "Los nuevos problemas de la vieja division de poderes"
 slug: los-nuevos-problemas-de-la-vieja-division
 date: 2026-12-15
-draft: true
+draft: false
 description: 'El traje chico de la constitución queda cada vez más incómodo.'
 categories:
   - debates
