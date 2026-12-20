@@ -1,7 +1,7 @@
 ---
 title: Dossier Especial Justicia Centrada en las Personas en América Latina. Lecturas para una agenda regional
 date: 2026-12-20T11:07:00
-draft: false
+draft: true
 slug: pcj
 description: Número especial de la Revista Jurídica de la FGV. Investigación empírica sobre acceso a la justicia con un enfoque que cambia la mirada
 categories: []
