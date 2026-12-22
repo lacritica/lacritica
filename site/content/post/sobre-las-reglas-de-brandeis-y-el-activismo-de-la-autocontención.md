@@ -2,7 +2,7 @@
 title: Sobre las reglas de Brandeis y el activismo de la autocontención
 slug: reglas-de-brandeis
 date: 2026-12-22T06:55:00
-draft: true
+draft: false
 description: La genealogía política de las siete reglas de Brandeis y el activismo subyacente en la autocontención judicial
 categories:
   - ensayos
@@ -75,12 +75,12 @@ Quería que los tribunales dejaran en paz a esas legislaturas estaduales porque 
 
 Cuando todo ese dispositivo fallaba y había que discutir la constitucionalidad de la ley, Brandeis echaba mano a otro recurso en cuya utilización también había sido pionero, consistente en abrumar a sus colegas con datos, estadísticas, informes oficiales y estudios de ciencias sociales que acreditaban la razonabilidad de la política pública en cuestión.
 
-**Digresiòn sobre el Brandeis Brief**
+**Digresión sobre el _Brandeis Brief_**
 
 Mucho antes de ser juez, Brandeis había conseguido algo que muy pocos abogados han conseguido en la historia de la profesión, que es darle su apellido a un género de la literatura forense. Todavía hoy se habla de _Brandeis briefs_ para aludir a los escritos que procuran sustentar una argumentación jurídica mediante el aporte de información empírica proveniente de otras disciplinas.
 
 El ejemplar fundacional del género es el escrito con el que en 1908 Brandeis defendió ante la Corte Suprema la constitucionalidad de una ley de Oregon que limitaba a diez horas la jornada laboral de las mujeres en ciertos establecimientos industriales (_Muller v. Oregon_). De las más de cien páginas del escrito, apenas dos estaban dedicadas a lo que convencionalmente entenderíamos por argumentación jurídica. El resto era una profusa compilación de material empírico, reunido con la colaboración de su cuñada Josephine Goldmark, acerca de los efectos de las jornadas laborales prolongadas sobre la salud de las trabajadoras. Con eso, Brandeis ganó el caso, lo que tenía su mérito si se recuerda que apenas tres años antes la Corte había declarado inconstitucional una ley que limitaba a diez horas la jornada laboral de los panaderos de Nueva York (el célebre _Lochner_).
- 
+
 **Retomando: la raíz política de las “reglas de Brandeis”** 
 
 Quienes toman las reglas de Brandeis como un conjunto pétreo de principios inherentes a la función judicial pueden subestimar la contingencia de su origen y el carácter deliberadamente político de la empresa a la que Brandeis dedicó buena parte de su vida como juez.
@@ -93,7 +93,7 @@ Lo que me interesa apuntar es que hay en esta historia una dimensión genética 
 
 Hay, por cierto, diferencias jurídicas importantes entre una cosa y la otra. Pero para la legislatura que sancionó la ley, para el gobernador que la promulgó y para los destinatarios de la política pública que con ella se instrumentaba, la diferencia puede ser, al menos por un buen tiempo, rigurosamente nula.
 
-**El activismo de la autocontención**
+**El paradojal activismo de la autocontención**
 
 Volvamos ahora a una observación de Posner que dejamos pasar algunos párrafos atrás.
 
@@ -103,7 +103,7 @@ Buena parte de la literatura que impugna el activismo judicial supone, con algun
 
 Lo que la historia de Brandeis nos permite advertir es que el juez que quiere _evitar_ que se invalide una ley y no encuentra en la Constitución una cláusula que le permita sustraerla del conocimiento de sus colegas tiene un incentivo muy parecido.
 
-Si hemos de creerle a Posner sobre la etimología intelectual de las Reglas Brandeis, en esa segunda empresa los jueces norteamericanos han tenido un éxito extraordinario, al punto de que varias de sus invenciones han terminado por parecernos consustanciales al concepto mismo de jurisdicción.
+Si hemos de creerle a Posner sobre la etimología intelectual de las Reglas de Brandeis, en esa segunda empresa los jueces norteamericanos han tenido un éxito extraordinario, al punto de que varias de sus invenciones han terminado por parecernos consustanciales al concepto mismo de jurisdicción.
 
 Hay en todo esto una circunstancia que acaso debiera preocupar a quienes objetan la creación judicial del derecho y propician, como antídoto, una escrupulosa observancia de las reglas de la autocontención judicial.
 
