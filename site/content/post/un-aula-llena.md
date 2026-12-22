@@ -1,17 +1,30 @@
 ---
-title: "Un aula llena"
+title: Un aula llena
 slug: un-aula-llena
 date: 2026-12-18
-description: 'Se jubiló Andrés Rossetti como profesor de la Facultad de Derecho de la Universidad Nacional de Córdoba. Una carta en homenaje de un amigo.'
+draft: false
+description: Se jubiló Andrés Rossetti como profesor de la Facultad de Derecho de la Universidad Nacional de Córdoba. Una carta en homenaje de un amigo.
 categories:
   - ensayos
 author:
   - Horacio Etchichury
 thumbnail:
-  - src: '/img/chicho.jpeg'
-highlight: true
+  - src: /img/chicho.jpeg
+    epigraph: ''
+    copyright: ''
+cover: []
+highlight: false
 highlight2: false
+simposio_grid: false
 exclude_thumbnail_from_body: true
+callouts: []
+featured_callout: null
+obra_reseñada: ''
+simposio: ''
+short_simposio: ''
+publicado_originalmente_en: ''
+autores_grouped: ''
+weight: null
 ---
 
 *Para Andrés Rossetti, maestro y amigo*
