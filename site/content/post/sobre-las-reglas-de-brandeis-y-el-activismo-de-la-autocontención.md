@@ -69,7 +69,7 @@ Ninguna de estas doctrinas, acota Posner, se encuentra en el texto de la Constit
 
 El artículo tiene su origen en [una conferencia que Posner había dado el año anterior en la Universidad de Chicago](https://www.youtube.com/watch?v=_ro0w0_Az_s&t=1071s), que felizmente está en YouTube. En la versión oral, liberado de las convenciones de la escritura académica (que de todos modos nunca lo inhibieron demasiado), Posner explica [en una sola frase](https://www.youtube.com/watch?v=_ro0w0_Az_s&t=1148s) la teoría de la autocontención judicial de Brandeis.
 
-He wanted the courts to leave these state legislatures alone because he liked their policies.
+> _He wanted the courts to leave these state legislatures alone because he liked their policies._
 
 Quería que los tribunales dejaran en paz a esas legislaturas estaduales porque le gustaban sus políticas.
 
