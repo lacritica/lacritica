@@ -11,7 +11,7 @@ author:
 thumbnail:
   - src: /img/1101371115_400.jpg
     epigraph: Justice Brandeis | Nov. 15, 1937
-    copyright: Revista Time
+    copyright: ''
 cover: []
 highlight: false
 highlight2: false
@@ -51,7 +51,7 @@ El origen de esta canónica enumeración es casi casual. Aparece en _[Ashwander 
 
 No aparece en el voto de la mayoría de la Corte, que efectivamente se ocupó de la cuestión constitucional, sino en un voto concurrente de Brandeis al que adhirieron otros tres jueces (Stone, Roberts y Cardozo). Y aparece en el tercer apartado de ese voto, luego de que Brandeis hubiera dedicado los dos anteriores a explicar por qué, con arreglo a conocidas reglas del derecho societario y de la jurisdicción de equidad, los accionistas en cuestión no estaban en condiciones de obtener lo que pedían. 
 
-Nótese, de paso, que si aplicáramos a Brandeis la tercera de las reglas de Brandeis tendríamos algún motivo para reprocharle la formulación de las siete. Para resolver el problema de esos accionistas no hacía falta escribir ese pequeño tratado sobre los límites de la jurisdicción constitucional. El que necesitaba escribirlo, y ya veremos por qué, era Brandeis. 
+Cabe señalar aquí que si aplicáramos a Brandeis la tercera de las reglas de Brandeis tendríamos algún motivo para reprocharle la formulación de las siete. Para resolver el problema de esos accionistas no hacía falta escribir ese pequeño tratado sobre los límites de la jurisdicción constitucional. El que necesitaba escribirlo, y ya veremos por qué, era Brandeis. 
 
 En rigor, Brandeis, por lo demás, no se atribuía la paternidad de ninguna de ellas, sino las presenta como un compilador, un curador. Lo que decía estar haciendo era dar cuenta de una serie de reglas que la Corte había desarrollado para su propio gobierno, y a ese efecto se ocupaba de documentar cada una de las entradas de su inventario con las correspondientes citas jurisprudenciales.
 
@@ -59,11 +59,11 @@ En rigor, Brandeis, por lo demás, no se atribuía la paternidad de ninguna de e
 
 En 2012 Richard Posner publicó en la _California Law Review_ un artículo sobre el auge y la caída de la autocontención judicial (“[The Rise and Fall of Judicial Self-Restraint](https://chicagounbound.uchicago.edu/journal_articles/1816/)”). El artículo es en buena medida una pequeña historia intelectual de esa idea, contada a través de las biografías de cinco de sus exponentes más conspicuos, James Bradley Thayer, Oliver Wendell Holmes, Louis Brandeis, Felix Frankfurter y Alexander Bickel.
 
-Nos interesa aquì Brandeis (1856-1941, en la Corte entre 1916 y 1939), que había sido alumno de Thayer en Harvard, era un progresista que había ido a dar a una Corte Suprema conservadora y activista. Junto con Benjamin Cardozo y Harlan F. Stone, Brandeis formó parte del ala liberal de la Corte Suprema durante la Gran Depresión: los llamados “Tres Mosqueteros”, quienes defendían las reformas del New Deal frente a los conservadores “Cuatro Jinetes” (Pierce Butler, James Clark McReynolds, George Sutherland y Willis Van Devanter).
+Nos interesa aquí Brandeis (1856-1941, en la Corte entre 1916 y 1939). Había sido alumno de Thayer en Harvard y era un progresista que había ido a dar a una Corte Suprema conservadora y activista. Junto con Benjamin Cardozo y Harlan F. Stone, Brandeis formó parte del ala liberal de la Corte Suprema durante la Gran Depresión: los llamados “Tres Mosqueteros”, quienes defendían las reformas del New Deal frente a los conservadores “Cuatro Jinetes” (Pierce Butler, James Clark McReynolds, George Sutherland y Willis Van Devanter).
 
 Era también un jeffersoniano, particularmente receloso de las grandes concentraciones de poder económico, de las grandes empresas, de las cadenas de comercios y del mundo de las finanzas. Muchas de sus antipatías eran compartidas por las legislaturas de los estados, que por entonces estaban bastante más a la izquierda que la mayoría de los jueces federales.
 
-En esas circunstancias, explica Posner, Brandeis se abocó a la tarea de adoptar, promover y expandir una serie de doctrinas que eliminaban o cuando menos diferían las ocasiones en que un tribunal federal podía declarar la inconstitucionalidad de una medida legislativa o ejecutiva. 
+En esas circunstancias Brandeis se abocó a la tarea de adoptar, promover y expandir una serie de doctrinas que eliminaban o cuando menos diferían las ocasiones en que un tribunal federal podía declarar la inconstitucionalidad de una medida legislativa o ejecutiva. 
 
 Ninguna de estas doctrinas, acota Posner, se encuentra en el texto de la Constitución ni en sus antecedentes ingleses. Todas son invenciones de los jueces norteamericanos y algunas son invenciones del propio Brandeis. 
 
@@ -81,6 +81,10 @@ Mucho antes de ser juez, Brandeis había conseguido algo que muy pocos abogados 
 
 El ejemplar fundacional del género es el escrito con el que en 1908 Brandeis defendió ante la Corte Suprema la constitucionalidad de una ley de Oregon que limitaba a diez horas la jornada laboral de las mujeres en ciertos establecimientos industriales (_Muller v. Oregon_). De las más de cien páginas del escrito, apenas dos estaban dedicadas a lo que convencionalmente entenderíamos por argumentación jurídica. El resto era una profusa compilación de material empírico, reunido con la colaboración de su cuñada Josephine Goldmark, acerca de los efectos de las jornadas laborales prolongadas sobre la salud de las trabajadoras. Con eso, Brandeis ganó el caso, lo que tenía su mérito si se recuerda que apenas tres años antes la Corte había declarado inconstitucional una ley que limitaba a diez horas la jornada laboral de los panaderos de Nueva York (el célebre _Lochner_).
 
+<figure><a href="https://archive.org/details/fatigueefficien00gold/page/n8/mode/1up"><img src="/img/screenshot-20261223-005717.png" alt="" title="Fatigue and Efficiency: A Study in Industry (1912) de Josephine Goldmark"></a><figcaption>El libro de Goldmark que fue la base del informe de su cuñado. Marida con el "Informe sobre el estado de las clases obreras en el interior de la República" de Bialet Massé (1904).</figcaption></figure>
+
+**---**
+
 **Retomando: la raíz política de las “reglas de Brandeis”** 
 
 Quienes toman las reglas de Brandeis como un conjunto pétreo de principios inherentes a la función judicial pueden subestimar la contingencia de su origen y el carácter deliberadamente político de la empresa a la que Brandeis dedicó buena parte de su vida como juez.
@@ -89,7 +93,7 @@ Desde luego, el hecho de que hayamos descubierto que alguien tenía un interés 
 
 Incluso podríamos hacer una defensa de las reglas de Brandeis bastante mejor que la que resulta de la explicación de Posner.
 
-Lo que me interesa apuntar es que hay en esta historia una dimensión genética donde una regla procesal tiene raíz política (incluso más “agonal” que “plenaria”), y en buena medida esto tambien nos puede explicar el benditísimo “Marbury”-. No los voy a convencer de ser progres a mis colegas, pero puedo convencerlos de que no les corresponde fallar el caso. 
+Lo que me interesa apuntar es que hay en esta historia una dimensión genética donde una regla procesal tiene raíz política (incluso más “agonal” que “plenaria”), y en buena medida esto también nos puede explicar el benditísimo “Marbury”-. No los voy a convencer de ser progres a mis colegas, pero puedo convencerlos de que no les corresponde fallar el caso. 
 
 Hay, por cierto, diferencias jurídicas importantes entre una cosa y la otra. Pero para la legislatura que sancionó la ley, para el gobernador que la promulgó y para los destinatarios de la política pública que con ella se instrumentaba, la diferencia puede ser, al menos por un buen tiempo, rigurosamente nula.
 
