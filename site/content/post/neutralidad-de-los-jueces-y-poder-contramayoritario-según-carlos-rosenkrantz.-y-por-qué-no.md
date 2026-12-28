@@ -2,7 +2,7 @@
 title: Neutralidad de los jueces y poder contramayoritario según Carlos Rosenkrantz. Y por qué no.
 slug: rosenkrantz
 date: 2026-12-28T09:00:00
-draft: false
+draft: true
 description: Una crítica a las ideas de neutralidad de los jueces y poder contramayoritario en Carlos Rosenkrantz
 categories:
   - ensayos
