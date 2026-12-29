@@ -9,7 +9,7 @@ categories:
 author:
   - Nahuel Maisley
 thumbnail:
-  - src: /img/5FD4E95C-5DEA-48C2-A4DF-6EDA8AF858B9_1_201_a.jpeg
+  - src: /img/0B02663A-11A2-4FCC-954F-7274F4045DB3_1_201_a.jpeg
     epigraph: ''
     copyright: ''
 cover: []
