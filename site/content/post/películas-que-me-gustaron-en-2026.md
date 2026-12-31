@@ -3,7 +3,7 @@ title: Películas que me gustaron en 2026
 slug: pelis-2026
 date: 2026-12-31T13:33:00
 draft: false
-description: Cuadro de honor y hall of shame
+description: Las que sí y las que no
 categories:
   - reseñas
 author:
