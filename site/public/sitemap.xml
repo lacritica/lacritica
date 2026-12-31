@@ -84,33 +84,57 @@
     <lastmod>2026-01-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/ensayos/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/post/federalismi_fantastici/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T13:33:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T13:33:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/pelis-2026/</loc>
+    <lastmod>2026-12-31T13:33:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/</loc>
+    <lastmod>2026-12-31T13:33:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/rese%C3%B1as/</loc>
+    <lastmod>2026-12-31T13:33:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/uvas-2027/</loc>
+    <lastmod>2026-12-31T12:54:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/ensayos/</loc>
+    <lastmod>2026-12-31T12:54:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/reivindicacion-de-lo-publico/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/debates/</loc>
+    <lastmod>2026-12-29T09:20:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/rosenkrantz/</loc>
+    <lastmod>2026-12-29T09:20:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/lo-evidente-a-esta-hora-sobre-el-ataque-a-cuba/</loc>
+    <lastmod>2026-12-29T00:15:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/reglas-de-brandeis/</loc>
+    <lastmod>2026-12-22T06:55:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/bocanadas/</loc>
+    <lastmod>2026-12-20T11:07:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/bocanadas/pcj/</loc>
+    <lastmod>2026-12-20T11:07:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/post/federalismi_fantastici/</loc>
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/un-aula-llena/</loc>
     <lastmod>2026-12-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/bocanadas/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/bocanadas/jueces-inc%C3%B3modos/</loc>
     <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/costa-rica-crisis/</loc>
-    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/debates/</loc>
     <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/los-nuevos-problemas-de-la-vieja-division/</loc>
@@ -246,9 +270,6 @@
     <lastmod>2026-10-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/la-remontada-constitucional/</loc>
-    <lastmod>2026-10-27T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/rese%C3%B1as/</loc>
     <lastmod>2026-10-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/post/justicia-como-eslogan/</loc>
@@ -1103,6 +1124,8 @@
     <loc>http://localhost:1313/autores/alejandro-osio/</loc>
   </url><url>
     <loc>http://localhost:1313/autores/alicia-ely-yamin/</loc>
+  </url><url>
+    <loc>http://localhost:1313/autores/alon-harel/</loc>
   </url><url>
     <loc>http://localhost:1313/autores/ana-correa/</loc>
   </url><url>
