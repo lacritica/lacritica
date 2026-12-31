@@ -29,7 +29,7 @@ weight: null
 
 Aquí mismo, el año pasado inauguramos [una tradición](https://www.lacritica.ar/post/doce-uvas-para-despedir-el-2025/) y este año, con la extraordinaria fuerza normativa que tienen los precedentes que hemos sentado nosotros mismos, nos sentimos obligados a seguirla.
 
-Procedemos: estas son nuestras doce uvas para despedir el año del señor de 2026. Esto no es un anuario, ni es una selección del Readers de esta publicación ni de otras. Es un comic relief y spleen delivery, esta es una purga, reminiscencias y flashbacks, nuestros deseos y declaraciones de intención, papeles tirados al viento y arremolinados en orden aleatorio.
+Procedemos: estas son nuestras doce uvas para despedir el año del señor de 2026. Esto no es un anuario, ni es una selección del Readers de esta publicación ni de otras. Es un _comic relief_ y un _spleen delivery_, esta es una purga, reminiscencias y flashbacks, nuestros deseos y declaraciones de intención, papeles tirados al viento y arremolinados en orden aleatorio.
 
 🍇 **1. Recuerdos de la purga.** Fragmentos laminares y blancos de bosques talados, alados, cayendo desde todos los pisos de los edificios, oscurecían el sol del mediodía cada último día hábil de diciembre. Por años sucedió eso, con epicentro en el microcentro porteño y réplicas en casi todas las tecnoburocracias públicas y privadas, que hacían su festiva y satisfactoria purga, y a la pasada salía eyectado, defenestrado, algún expediente o papel valioso, de la época en que los papeles valían algo y los abrochábamos, anillábamos y cosíamos para mejorar el manejo, estibado, y la experiencia de usuario de su consulta.
 
@@ -81,7 +81,7 @@ Durante buena parte de la historia de la inteligencia artificial estuvimos muy i
 
 Entre las muchas cosas que podemos hacer por los demás está la de no reducirlos al peor de sus días, al más desafortunado de sus dichos, al más estúpido de sus actos. Beneficio del que esperamos gozar por estricta reciprocidad. [No somos la comunidad de los mejores, somos todos pecadores](https://www.youtube.com/watch?v=ssYP0E5hqJA), pero somos llamados con los problemas que tenemos, con las limitaciones que tenemos, sin beneficio de inventario, ninguno sobra, ninguno está de más. [Todos](https://www.youtube.com/watch?v=6M6samPEMpM).
 
-🍇 **9. La Odisea.** O: una historia que es, finalmente, la historia de un tipo cansado que se quiere volver a la casa. La película de Christopher Nolan me pareció un siete. El acontecimiento cultural que la rodeó me pareció un diez. 
+🍇 **9. La Odisea.** O: una historia que es, finalmente, la historia de un tipo cansado que se quiere volver a la casa. La película de Christopher Nolan me pareció un siete (en esta misma ediciòn, Roberto Gargarella hace su [canon y anticanon del año fílmico](https://www.lacritica.ar/post/pelis-2026/)). El acontecimiento cultural que la rodeó me pareció un diez. 
 
 Emociona que un cuento largo proletario y portuario, llevado de boca en boca de juglares analfabetos que en verdad eran payadores, lleno de la aventura y la fantasía y las historias que van creciendo con exageraciones y más IVA, luego empotrado y disectado en tablas de bronce y marfil por esnobs y copetudos pretenciosos, por eruditos estériles, un relato griego que (y ahí acierta Nolan) se cantó y contó en los bajos fondos sea finalmente recuperado por el pueblo y el piberío global, en salas de todo el mundo, en tiempos de peliculas de superheroes muñequitos y sagas con números romanos, y que a todos les haya refregado en la cara el mandato divino de la Ley de Zeus: la _xenia_, la empatía con el extraño que podría ser un Dios disfrazado. Bienvenidos todos, to-dos.
 
@@ -109,8 +109,8 @@ En algún momento de nuestras vidas, sin que hayamos sido debidamente notificado
 
 ⁂
 
-En 2027 tendremos elecciones presidenciales, provinciales y municipales, un Mundial en Brasil, otro en Australia, un eclipse anular de sol, una nave espacial que llegará a los asteroides troyanos de Júpiter, un montón de gente que llegará a esta Tierra, a estas tierras, y un montón de gente que se nos va a ir, es un soplo la vida._
+En 2027 tendremos elecciones presidenciales, provinciales y municipales, un Mundial en Brasil, otro en Australia, un eclipse anular de sol, una nave espacial que llegará a los asteroides troyanos de Júpiter, un montón de gente que llegará a esta Tierra, a estas tierras, y un montón de gente que se nos va a ir, es un soplo la vida.\_
 
 Feliz 2027, gente. 🍾🥂
 
-[^1]:  Nota a la redacción: tenemos que organizar un torneo interno de TimeGuessr cuyo ganador/a, investido del título de campeón/a de *La Crítica del Derecho*, desafiará a cualquier postulante que se presente en representación de cualquier publicación digital, departamento académico u oficina jurisdiccional, nacional o extranjera.
+[^1]:  Nota a la redacción: tenemos que organizar un torneo interno de TimeGuessr cuyo ganador/a, investido del título de campeón/a de _La Crítica del Derecho_, desafiará a cualquier postulante que se presente en representación de cualquier publicación digital, departamento académico u oficina jurisdiccional, nacional o extranjera.
