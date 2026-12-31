@@ -91,7 +91,7 @@ Aprovechamos para recomendar a los interesados en los problemas de la interpreta
 
 Como a Messi, como a Homero, el mundo y su país le está haciendo justicia divina: encontramos en big 2026 no un Borges bardeado por excéntrico, un borges fetiche de los pseudoeruditos, repudiado por gorila y por solipsista, sino un Borges zorro y no erizo, que hackeo sistemáticamente los vericuetos y artificios del arte y en el camino desveló claves para mirar la vida y el mundo: el descubrimiento de Borges como un humanista.
 
-Es tambien el año en que sale su reedicion del [mejor libro de Borges que no escribió Borges](https://www.infobae.com/cultura/2026/10/10/que-tiene-de-nuevo-la-reedicion-del-borges-de-bioy-diez-claves-de-la-esperada-version-definitiva-veinte-anos-despues/?gad_source=1&gad_campaignid=21937287514&gbraid=0AAAAADmqXxQMbqSHIy8E68DzDUojwTn5s&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHdmA77i8HRIpxBJ9i337dXHvHV0NZHjIp5Qmkogt6VzwNo1ikou9txoCUJMQAvD_BwE), y de su biografía definitiva, y traidora, que no se lee sino que se ve (me van a acusar de tilingo pero en este contexto qué decirles, vean esta entrevista a [Borges Watson y Montequin Sherlock en Nueva York](https://www.youtube.com/watch?v=LojNm2SlM-8)).
+Es tambien el año en que sale su reedicion del [mejor libro de Borges que no escribió Borges](https://www.infobae.com/cultura/2026/10/10/que-tiene-de-nuevo-la-reedicion-del-borges-de-bioy-diez-claves-de-la-esperada-version-definitiva-veinte-anos-despues/?gad_source=1&gad_campaignid=21937287514&gbraid=0AAAAADmqXxQMbqSHIy8E68DzDUojwTn5s&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHdmA77i8HRIpxBJ9i337dXHvHV0NZHjIp5Qmkogt6VzwNo1ikou9txoCUJMQAvD_BwE), y de su biografía definitiva, y traidora, que no se lee sino que se ve (vean esta entrevista a [Llinás Watson y Montequin Sherlock en Nueva York](https://www.youtube.com/watch?v=LojNm2SlM-8)).
 
 Algún día habría que hacer un programa de Teoría General del Derecho enteramente basado en textos de Borges. Tenemos cubiertas las unidades de fuentes, interpretación, derechos personalísimos, causalidad, prueba, castigo, responsabilidad colectiva, clasificación y sistemas normativos. Con diferentes variantes lo hicieron [Pitlevnik](https://www.lacritica.ar/post/borges-y-los-aniversarios/) y [Sosa Escudero](https://www.youtube.com/watch?v=vdLJXklql1s). 
 
@@ -109,7 +109,7 @@ En algún momento de nuestras vidas, sin que hayamos sido debidamente notificado
 
 ⁂
 
-En 2027 tendremos elecciones presidenciales, provinciales y municipales, un Mundial en Brasil, otro en Australia, un eclipse anular de sol, una nave espacial que llegará a los asteroides troyanos de Júpiter, un montón de gente que llegará a esta Tierra, a estas tierras, y un montón de gente que se nos va a ir, es un soplo la vida.\_
+_En 2027 tendremos elecciones presidenciales, provinciales y municipales, un Mundial en Brasil, otro en Australia, un eclipse anular de sol, una nave espacial que llegará a los asteroides troyanos de Júpiter, un montón de gente que llegará a esta Tierra, a estas tierras, y un montón de gente que se nos va a ir, es un soplo la vida._
 
 Feliz 2027, gente. 🍾🥂
 
