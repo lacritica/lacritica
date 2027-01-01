@@ -27,7 +27,6 @@ autores_grouped: ''
 weight: null
 ---
 
-
 - **[Possible Love](https://letterboxd.com/film/possible-love/)**, de Lee Chang-dong.
 - **[Yunan](https://letterboxd.com/film/yunan/)**, de Ameer Fakher Eldin.
 - **[Biografía de Jorge Luis Borges](https://letterboxd.com/film/life-of-jorge-luis-borges/)**, de Mariano Llinás.
@@ -49,6 +48,8 @@ weight: null
 
 ## Pelis que no
 
+_aunque hubiera querido que sí_
+
 - **[Amarga Navidad](https://letterboxd.com/film/bitter-christmas/)**, de Pedro Almodóvar.
 - **[La bola negra](https://letterboxd.com/film/la-bola-negra/)**, de Javier Ambrossi y Javier Calvo.
 - **[Father Mother Sister Brother](https://letterboxd.com/film/father-mother-sister-brother/)**, de Jim Jarmusch.
@@ -57,3 +58,4 @@ weight: null
 - **[Blue Heron](https://letterboxd.com/film/blue-heron/)**, de Sophy Romvari.
 - **[Wild Horse Nine](https://letterboxd.com/film/wild-horse-nine/)**, de Martin McDonagh.
 - **[Fatherland](https://letterboxd.com/film/fatherland-2026/)**, de Paweł Pawlikowski.
+- **[Yo soy Rocky](https://letterboxd.com/film/i-play-rocky/)**, de Peter Farrelly.
